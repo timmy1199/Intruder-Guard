@@ -289,20 +289,7 @@ export default function App() {
               </div>
           )}
 
-          <section className="stat-banner container jitter-slower">
-              <div className="stat-item">
-                  <h2>{pageVisits}</h2>
-                  <p>PAGE VISITS</p>
-              </div>
-              <div className="stat-item" style={{ borderLeft: '2px solid rgba(255,255,255,0.1)', paddingLeft: '4rem' }}>
-                  <h2>{downloads}</h2>
-                  <p>INSTALLS</p>
-              </div>
-              <div className="stat-item" style={{ borderLeft: '2px solid rgba(255,255,255,0.1)', paddingLeft: '4rem' }}>
-                <div style={{ opacity: 0.8, fontSize: '1.2rem', fontWeight: 900 }}>0.2s</div>
-                <p>TRIGGER LATENCY</p>
-              </div>
-          </section>
+
 
           <section className="readable-section" style={{ border: '4px solid var(--color-black)' }}>
               <div className="section-label">FREQUENTLY_ASKED // FAQ</div>
